@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI Research Lab · 일일 결과물 뷰어</title>
+  <meta name="description" content="AI_Research_Lab에서 매일 아침 생성되는 연구 결과물을 날짜·단계별로 골라 보는 인덱스 대시보드입니다. 원본 파일은 Google Drive 권한으로 보호됩니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Hahmlet:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f5ef;
+      --surface: #fdfbf7;
+      --mist: #eef0e7;
+      --line: #ddd7c9;
+      --ink: #1f2b22;
+      --ink-soft: #4e5d52;
+      --sage: #4a634d;
+      --sage-light: #e5ebe2;
+      --gold: #a77b30;
+      --gold-soft: #f7efe0;
+      --crimson: #8f3241;
+      --crimson-soft: #f7ebee;
+      --shadow: 0 14px 36px rgba(31, 43, 34, 0.06);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background:
+        radial-gradient(circle at 8% 5%, rgba(215, 226, 211, 0.42), transparent 34%),
+        radial-gradient(circle at 92% 8%, rgba(235, 224, 198, 0.42), transparent 32%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding-bottom: 56px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    .serif { font-family: "Bodoni Moda", "Hahmlet", Georgia, serif; }
+    .kr-serif { font-family: "Hahmlet", Georgia, "AppleMyungjo", serif; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(248, 245, 239, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(221, 215, 201, 0.85);
+    }
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 1.18rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--sage);
+    }
+    .header-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .header-links a {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .header-links a:hover {
+      background: var(--mist);
+      color: var(--ink);
+    }
+    .header-links a.drive-btn {
+      background: var(--ink);
+      color: #fdfbf7;
+    }
+    .header-links a.drive-btn:hover { background: var(--sage); }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      padding: 40px 0 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--sage);
+      background: var(--sage-light);
+      border: 1px solid rgba(74, 99, 77, 0.2);
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 3.8vw, 2.6rem);
+      line-height: 1.2;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      color: var(--ink-soft);
+      font-size: 0.96rem;
+      max-width: 600px;
+      word-break: keep-all;
+    }
+    .updated-badge {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 8px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .stat-card .label {
+      font-size: 0.78rem;
+      color: var(--ink-soft);
+      margin-bottom: 4px;
+    }
+    .stat-card .val {
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    /* Privacy Callout */
+    .privacy-note {
+      background: var(--gold-soft);
+      border: 1px solid rgba(167, 123, 48, 0.28);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 0.85rem;
+      color: #5c4316;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      word-break: keep-all;
+    }
+
+    /* Filters Card */
+    .filters-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .filter-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1 1 220px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.92rem;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--sage);
+      background: #fff;
+    }
+    .date-pills, .folder-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .pill-btn {
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--ink-soft);
+      border: 1px solid transparent;
+      transition: all 0.14s ease;
+    }
+    .pill-btn:hover { color: var(--ink); border-color: var(--line); }
+    .pill-btn.active {
+      background: var(--ink);
+      color: #fdfbf7;
+    }
+    .pill-btn.date.active {
+      background: var(--sage);
+      color: #fff;
+    }
+
+    /* Results list */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 22px 0 12px;
+    }
+    .section-head h2 {
+      font-size: 1.24rem;
+      font-weight: 600;
+    }
+    .section-head span {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+    }
+
+    .items-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .item-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.14s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .item-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--sage);
+      box-shadow: var(--shadow);
+    }
+    .item-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.76rem;
+    }
+    .folder-tag {
+      background: var(--mist);
+      color: var(--sage);
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .type-tag {
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      background: var(--gold-soft);
+      color: #6f5119;
+    }
+    .type-tag.DOCX { background: #e8f0fe; color: #1a56b0; }
+    .type-tag.DOCS { background: #e8f4ed; color: #206a41; }
+    .type-tag.XLSX, .type-tag.SHEETS { background: #e6f4ea; color: #186a3b; }
+    .type-tag.TXT { background: #f2f0ec; color: #545952; }
+    .item-name {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-all;
+      line-height: 1.45;
+    }
+    .item-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+    }
+    .open-link {
+      font-weight: 600;
+      color: var(--sage);
+      white-space: nowrap;
+    }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--line);
+      border-radius: 14px;
+      color: var(--ink-soft);
+    }
+
+    /* Folder Grid */
+    .folder-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .folder-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: all 0.14s ease;
+    }
+    .folder-card:hover {
+      border-color: var(--sage);
+      background: var(--mist);
+    }
+    .folder-card strong {
+      font-size: 0.82rem;
+      word-break: break-word;
+    }
+    .folder-card span {
+      font-size: 0.76rem;
+      color: var(--ink-soft);
+    }
+
+    footer {
+      max-width: var(--max);
+      margin: 40px auto 0;
+      padding: 20px 20px 0;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    @media (max-width: 900px) {
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .items-list { grid-template-columns: 1fr; }
+      .folder-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand"><span class="brand-dot"></span><span class="serif">AI Research Lab</span></a>
+      <div class="header-links">
+        <a href="https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK" target="_blank" rel="noopener noreferrer" class="drive-btn">Google Drive 원본 폴더 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">매일 아침 09:00 생성 결과물 뷰어</div>
+        <h1 class="kr-serif">AI_Research_Lab 결과물 보드</h1>
+        <p>날짜와 단계(폴더)를 골라 생성된 문헌 조사·서론·본론·검토 보고서를 빠르게 찾아 열고 확인할 수 있는 별도 인덱스 페이지입니다.</p>
+      </div>
+      <div class="updated-badge" id="updated-badge">최근 동기화 확인 중...</div>
+    </section>
+
+    <div class="stats">
+      <div class="stat-card">
+        <div class="label">전체 결과물</div>
+        <div class="val" id="stat-total">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">최신 생성일</div>
+        <div class="val" id="stat-latest">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">활성 폴더</div>
+        <div class="val" id="stat-folders">-</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">현재 필터 표시</div>
+        <div class="val" id="stat-filtered">-</div>
+      </div>
+    </div>
+
+    <div class="privacy-note">
+      <strong>🔒 원본 보호 안내:</strong>
+      <span>이 공개 페이지에는 파일명·생성일·폴더 같은 목록 정보만 올라가며, 연구 본문은 Google Drive 로그인 권한이 있는 계정에서만 열람할 수 있습니다.</span>
+    </div>
+
+    <div class="filters-card">
+      <div class="filter-top">
+        <input id="search-input" class="search-input" type="search" placeholder="파일명, 폴더명, 형식(DOCX, XLSX 등)으로 검색..." />
+        <div class="date-pills" id="date-pills"></div>
+      </div>
+      <div class="folder-pills" id="folder-pills"></div>
+    </div>
+
+    <div class="section-head">
+      <h2 class="kr-serif">결과물 목록</h2>
+      <span id="result-count">0건</span>
+    </div>
+    <div class="items-list" id="items-list">
+      <div class="empty-state">목록을 불러오는 중입니다...</div>
+    </div>
+
+    <div class="section-head" style="margin-top:34px;">
+      <h2 class="kr-serif">단계별 폴더 바로가기</h2>
+      <span>클릭하면 Google Drive 폴더가 새 창으로 열립니다</span>
+    </div>
+    <div class="folder-grid" id="folder-grid"></div>
+  </main>
+
+  <footer>
+    AI Research Lab Index · Separate URL (`/lab/`) · Private files stay in Google Drive
+  </footer>
+
+  <script>
+    const state = {
+      items: [],
+      folders: [],
+      selectedDate: 'ALL',
+      selectedFolder: 'ALL',
+      query: '',
+    };
+
+    function render() {
+      const q = state.query.trim().toLowerCase();
+      const filtered = state.items.filter((it) => {
+        if (state.selectedDate !== 'ALL' && it.date !== state.selectedDate) return false;
+        if (state.selectedFolder !== 'ALL' && it.folder !== state.selectedFolder) return false;
+        if (q && !(it.name.toLowerCase().includes(q) || it.folder.toLowerCase().includes(q) || it.type.toLowerCase().includes(q))) {
+          return false;
+        }
+        return true;
+      });
+
+      document.getElementById('stat-filtered').textContent = `${filtered.length}개`;
+      document.getElementById('result-count').textContent = `총 ${filtered.length}건 (최신순)`;
+
+      const listEl = document.getElementById('items-list');
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">조건에 맞는 결과물이 없습니다. 필터를 초기화해 보세요.</div>';
+        return;
+      }
+
+      listEl.innerHTML = filtered.map((it) => `
+        <a class="item-card" href="${it.link}" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="item-meta">
+              <span class="folder-tag">${it.folder}</span>
+              <span class="type-tag ${it.type}">${it.type}</span>
+            </div>
+            <div class="item-name" style="margin-top:10px;">${it.name}</div>
+          </div>
+          <div class="item-footer">
+            <span>${it.time_kst} KST</span>
+            <span class="open-link">드라이브에서 열기 →</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    function renderFilters() {
+      const dates = Array.from(new Set(state.items.map((i) => i.date))).sort().reverse();
+      const datePills = document.getElementById('date-pills');
+      datePills.innerHTML = ['ALL', ...dates].map((d) =>
+        `<button class="pill-btn date ${state.selectedDate === d ? 'active' : ''}" data-date="${d}">${d === 'ALL' ? '전체 날짜' : d}</button>`
+      ).join('');
+      datePills.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedDate = btn.dataset.date;
+          datePills.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
+          render();
+        });
+      });
+
+      const folderNames = Array.from(new Set(state.items.map((i) => i.folder))).sort();
+      const folderPills = document.getElementById('folder-pills');
+      folderPills.innerHTML = ['ALL', ...folderNames].map((f) =>
+        `<button class="pill-btn ${state.selectedFolder === f ? 'active' : ''}" data-folder="${f}">${f === 'ALL' ? '전체 단계' : f}</button>`
+      ).join('');
+      folderPills.querySelectorAll('button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedFolder = btn.dataset.folder;
+          folderPills.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
+          render();
+        });
+      });
+
+      const folderGrid = document.getElementById('folder-grid');
+      folderGrid.innerHTML = state.folders.map((f) => `
+        <a class="folder-card" href="${f.link}" target="_blank" rel="noopener noreferrer">
+          <strong>${f.name}</strong>
+          <span>파일 ${f.count}개 ↗</span>
+        </a>
+      `).join('');
+    }
+
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      state.query = e.target.value;
+      render();
+    });
+
+    fetch('data.json?t=' + Date.now())
+      .then((r) => r.json())
+      .then((data) => {
+        state.items = data.items || [];
+        state.folders = data.folders || [];
+        const dates = Array.from(new Set(state.items.map((i) => i.date))).sort().reverse();
+        const activeFolders = state.folders.filter((f) => f.count > 0).length;
+        document.getElementById('updated-badge').textContent = `최근 동기화: ${data.updated_at}`;
+        document.getElementById('stat-total').textContent = `${state.items.length}개`;
+        document.getElementById('stat-latest').textContent = dates[0] || '-';
+        document.getElementById('stat-folders').textContent = `${activeFolders} / ${state.folders.length}`;
+        renderFilters();
+        render();
+      })
+      .catch(() => {
+        document.getElementById('items-list').innerHTML = '<div class="empty-state">data.json을 불러오지 못했습니다.</div>';
+      });
+  </script>
+</body>
+</html>
