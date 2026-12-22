@@ -494,8 +494,30 @@
 
     <section id="video">
       <div class="section-head">
-        <h2 class="kr-serif">2026 → 2027 연말연시 인사 영상</h2>
-        <span>총 39초 · 소리 켜고 감상해 주세요</span>
+        <h2 class="kr-serif">2026 병오년(말) → 2027 정미년(양) 인사 영상</h2>
+        <span>총 30초 · 소리 켜고 감상해 주세요</span>
+      </div>
+      <div class="card video-card">
+        <div class="video-frame">
+          <video id="featured-video" controls playsinline preload="metadata" poster="featured-poster.jpg">
+            <source src="featured.mp4" type="video/mp4" />
+            브라우저가 비디오 재생을 지원하지 않습니다. 아래 링크에서 내려받아 시청해 주세요.
+          </video>
+        </div>
+        <div class="video-meta">
+          <div class="chapters">
+            <span class="pill rose">대표 인사 영상</span>
+            <span style="font-size:0.86rem;color:var(--ink-soft);align-self:center;">한복 입은 말과 양의 새해 바통터치 인사</span>
+          </div>
+          <a href="featured.mp4" download="2026-2027_병오년정미년_인사영상.mp4" class="download-link">↓ 영상 저장 (13MB)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-hosts">
+      <div class="section-head">
+        <h2 class="kr-serif">진행자 버전 연말연시 인사 영상</h2>
+        <span>총 39초 · 1박 2일 감사 & 쿠키 영상 포함</span>
       </div>
       <div class="card video-card">
         <div class="video-frame">
@@ -511,7 +533,7 @@
             <button class="chapter-btn" data-time="19.6">00:20 2027 새해 인사</button>
             <button class="chapter-btn cookie" data-time="29.4">00:29 쿠키 영상 반전</button>
           </div>
-          <a href="video.mp4" download="2026-2027_연말연시_인사영상.mp4" class="download-link">↓ 영상 저장 (15MB)</a>
+          <a href="video.mp4" download="2026-2027_연말연시_인사영상_진행자.mp4" class="download-link">↓ 영상 저장 (15MB)</a>
         </div>
       </div>
     </section>
@@ -622,8 +644,9 @@
       chapterBtns.forEach((b, i) => b.classList.toggle('active', i === activeIdx));
     });
 
+    const featuredVideo = document.getElementById('featured-video');
     document.getElementById('hero-play-btn').addEventListener('click', () => {
-      setTimeout(() => video.play().catch(() => {}), 350);
+      setTimeout(() => featuredVideo.play().catch(() => {}), 350);
     });
   </script>
 </body>
