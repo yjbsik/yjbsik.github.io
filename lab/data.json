@@ -1,59 +1,55 @@
 {
-  "updated_at": "2026-12-23 15:31 KST",
+  "updated_at": "2026-12-24 09:15 KST",
   "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
   "folders": [
-    {
-      "name": "00_Research_Plan",
-      "count": 1,
-      "link": "https://drive.google.com/drive/folders/1qt0GKkCV_fDvvsKtX1SbSI0QasXxs1ex"
-    },
-    {
-      "name": "01_Papers",
-      "count": 0,
-      "link": "https://drive.google.com/drive/folders/1mNhtZbGc2uzI5Mt7K99poI-4by00PBnc"
-    },
-    {
-      "name": "02_Daily_Reports",
-      "count": 3,
-      "link": "https://drive.google.com/drive/folders/1Cb2ZCx9Xyc06_4dhwo2J48CkOsQxI6nF"
-    },
-    {
-      "name": "03_Literature_Review",
-      "count": 2,
-      "link": "https://drive.google.com/drive/folders/1QH0ehMDTFRY8nbLtZpkamDuobxA1LRKW"
-    },
-    {
-      "name": "04_Introduction",
-      "count": 6,
-      "link": "https://drive.google.com/drive/folders/1n_PBN0cZOeHOUiS0ANwgKrozUoA2uMjx"
-    },
-    {
-      "name": "05_Main_Text",
-      "count": 6,
-      "link": "https://drive.google.com/drive/folders/1JG8fggi6vvqXuzS7w2Md6UXlCR0Px-ME"
-    },
-    {
-      "name": "06_References",
-      "count": 2,
-      "link": "https://drive.google.com/drive/folders/1iPCu4jYfvqyjlEnIr0I12oM5AUOdiV2Y"
-    },
-    {
-      "name": "07_Review",
-      "count": 2,
-      "link": "https://drive.google.com/drive/folders/1Sfq0InaXlZsf5w3d2DOrPMgnXKnNK5PU"
-    },
-    {
-      "name": "08_Final_Paper",
-      "count": 0,
-      "link": "https://drive.google.com/drive/folders/1LG6GKoG6jna_j8x9W-JSq25uACn5OGkT"
-    },
-    {
-      "name": "STEP7_Integration_Test",
-      "count": 8,
-      "link": "https://drive.google.com/drive/folders/1SkXGJkpC8Q-JInRKesWEUeBa0LsZss99"
-    }
+    "00_Research_Plan",
+    "01_Papers",
+    "02_Daily_Reports",
+    "03_Literature_Review",
+    "04_Introduction",
+    "05_Main_Text",
+    "06_References",
+    "07_Review",
+    "08_Final_Paper",
+    "STEP7_Integration_Test"
   ],
   "items": [
+    {
+      "name": "MainText_Revision_20261224_v2",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-24",
+      "time_kst": "09:14",
+      "iso": "2026-12-24T00:14:36.948Z",
+      "link": "https://docs.google.com/document/d/1eypB91TiF0pEc5rdh0QZiNyUsXrim3EgyqTgIK5IGuA/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261224_v2",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-24",
+      "time_kst": "09:14",
+      "iso": "2026-12-24T00:14:32.625Z",
+      "link": "https://docs.google.com/document/d/1E6y8KHPLsI2n8dZzB4pIEOoGNnkbJUrSt9StTPNucj4/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261224_v1",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-24",
+      "time_kst": "09:08",
+      "iso": "2026-12-24T00:08:44.420Z",
+      "link": "https://docs.google.com/document/d/1Y0PScfjVyNv9M2JE9jyvwCTnf8ahSkZgo2IRqVwvwg0/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261224_v1",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-24",
+      "time_kst": "09:08",
+      "iso": "2026-12-24T00:08:40.415Z",
+      "link": "https://docs.google.com/document/d/1t8LWCm55ajez-iO1wEVTqD1JMjdZ5rhSJ0veVnAhUis/edit?usp=drivesdk"
+    },
     {
       "name": "Daily_Research_Report_20261223",
       "folder": "02_Daily_Reports",
