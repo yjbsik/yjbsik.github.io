@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:14 KST",
+  "updated_at": "2026-12-25 15:31 KST",
   "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
   "folders": [
     "00_Research_Plan",
@@ -14,6 +14,60 @@
     "STEP7_Integration_Test"
   ],
   "items": [
+    {
+      "name": "Daily_Research_Report_20261225",
+      "folder": "02_Daily_Reports",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:46.245Z",
+      "link": "https://docs.google.com/document/d/1KaJvzgTOARs-yilXKll8io1uH1KGJaVQdKdz6jas6E4/edit?usp=drivesdk"
+    },
+    {
+      "name": "Review_Report_20261225_v1",
+      "folder": "07_Review",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:41.765Z",
+      "link": "https://docs.google.com/document/d/17ObDp4dtF8Unn5F7HUnLQS5RDHZBVMYHpa_fyVqAmK8/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Review_20261225_v1",
+      "folder": "03_Literature_Review",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:37.740Z",
+      "link": "https://docs.google.com/document/d/1Njf90Op3dtL4iRbZSvI39S3yKBr6FH4V5kCSUCPDsPI/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Registry_20261225_v1",
+      "folder": "06_References",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:33.406Z",
+      "link": "https://docs.google.com/document/d/1jSEEfL613iUDPUF5qnAL9cmq_vRQqrdTPktDf3XsFsM/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261225_v3",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:28.983Z",
+      "link": "https://docs.google.com/document/d/1p6hOahTDNB-JybwXWLIdWX0GmpQzYSAeR6NPkSSwoNQ/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261225_v3",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:14",
+      "iso": "2026-12-25T00:14:24.549Z",
+      "link": "https://docs.google.com/document/d/1iB3lPTE3Ey0OasED4LTVU5VlvDhcaDdxntnmk_ESXOs/edit?usp=drivesdk"
+    },
     {
       "name": "MainText_Revision_20261225_v2",
       "folder": "05_Main_Text",
