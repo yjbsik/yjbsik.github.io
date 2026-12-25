@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:31 KST",
+  "updated_at": "2026-12-25 09:14 KST",
   "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
   "folders": [
     "00_Research_Plan",
@@ -14,6 +14,42 @@
     "STEP7_Integration_Test"
   ],
   "items": [
+    {
+      "name": "MainText_Revision_20261225_v2",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:11",
+      "iso": "2026-12-25T00:11:22.564Z",
+      "link": "https://docs.google.com/document/d/1oTamCDz5G3xEUBzVP-kUxBf0XJIbp7ORnPN_4VVqGqA/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261225_v2",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:11",
+      "iso": "2026-12-25T00:11:17.705Z",
+      "link": "https://docs.google.com/document/d/192wJCbsQdUDRuQLgamWMPKbIm2DyL5uURCx5SSpSLhU/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261225_v1",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:07",
+      "iso": "2026-12-25T00:07:38.812Z",
+      "link": "https://docs.google.com/document/d/19jKDFnojnYCx4jKmoyK7CyLjC1QcwEI6Vym4O3wHonM/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261225_v1",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-25",
+      "time_kst": "09:07",
+      "iso": "2026-12-25T00:07:34.581Z",
+      "link": "https://docs.google.com/document/d/14o5Lx106Jbhvu1sKxSAAMaPXYONvdxJbe7r7i-L8Ns0/edit?usp=drivesdk"
+    },
     {
       "name": "Daily_Research_Report_20261224",
       "folder": "02_Daily_Reports",
