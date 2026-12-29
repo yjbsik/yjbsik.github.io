@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:19 KST",
+  "updated_at": "2026-12-29 09:13 KST",
   "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
   "folders": [
     "00_Research_Plan",
@@ -13,6 +13,42 @@
     "루트"
   ],
   "items": [
+    {
+      "name": "MainText_Revision_20261229_v2",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-29",
+      "time_kst": "09:12",
+      "iso": "2026-12-29T00:12:18.715Z",
+      "link": "https://docs.google.com/document/d/1L6KObwcCvvH00n8Hh5-HUZuVVOSODJac1NBYn3yZEcs/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261229_v2",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-29",
+      "time_kst": "09:12",
+      "iso": "2026-12-29T00:12:14.336Z",
+      "link": "https://docs.google.com/document/d/1rfyqVD5J20nhpIQEbd-j-XSXZFXz4qN0bhSzp4W-o3g/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261229_v1",
+      "folder": "05_Main_Text",
+      "type": "DOC",
+      "date": "2026-12-29",
+      "time_kst": "09:08",
+      "iso": "2026-12-29T00:08:31.300Z",
+      "link": "https://docs.google.com/document/d/1rQcoEQcGIgmFtV8ywEpEfbKbeirei-cerlCnYK3khgw/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261229_v1",
+      "folder": "04_Introduction",
+      "type": "DOC",
+      "date": "2026-12-29",
+      "time_kst": "09:08",
+      "iso": "2026-12-29T00:08:26.478Z",
+      "link": "https://docs.google.com/document/d/12xGnna2aG05Yo7YY9K4Lp1EH6uCRyg69Q6I6I0yUUOk/edit?usp=drivesdk"
+    },
     {
       "name": "Daily_Research_Report_20261228",
       "folder": "02_Daily_Reports",
