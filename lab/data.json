@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:18 KST",
+  "updated_at": "2026-12-31 09:14 KST",
   "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
   "folders": [
     "00_Research_Plan",
@@ -12,13 +12,50 @@
     "STEP7_Integration_Test",
     "루트",
     "01_Papers",
-    "08_Final_Paper"
+    "08_Final_Paper",
+    "루트 (AI_Research_Lab)"
   ],
   "items": [
     {
+      "name": "MainText_Revision_20261231_v2",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:13",
+      "iso": "2026-12-31T00:13:45.000Z",
+      "link": "https://docs.google.com/document/d/1kBuuneYLkSN_jkAL_SqF1LGCa5h_1g-EQftg_Hu4eIM/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261231_v2",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:13",
+      "iso": "2026-12-31T00:13:41.000Z",
+      "link": "https://docs.google.com/document/d/1jRJoMEUsN5f-o-RZ-cGu3Szm9CiJ1N8rNoSV1ddp43A/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261231_v1",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:09",
+      "iso": "2026-12-31T00:09:22.000Z",
+      "link": "https://docs.google.com/document/d/1msSqeBGWIyNHlVYlNWjifDaP9ENSj2IV0Wzdx9YUfas/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261231_v1",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:09",
+      "iso": "2026-12-31T00:09:17.000Z",
+      "link": "https://docs.google.com/document/d/1uwI3Kyg_75pPw5zQumu_BBLQqfKlEBgFFBqAnIWLwao/edit?usp=drivesdk"
+    },
+    {
       "name": "Daily_Research_Report_20261230",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:53.000Z",
@@ -27,7 +64,7 @@
     {
       "name": "Review_Report_20261230_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:40.000Z",
@@ -36,7 +73,7 @@
     {
       "name": "Literature_Review_20261230_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:36.000Z",
@@ -45,7 +82,7 @@
     {
       "name": "Literature_Registry_20261230_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:32.000Z",
@@ -54,7 +91,7 @@
     {
       "name": "MainText_Revision_20261230_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:27.000Z",
@@ -63,7 +100,7 @@
     {
       "name": "Introduction_Revision_20261230_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
       "iso": "2026-12-30T00:16:23.000Z",
@@ -72,7 +109,7 @@
     {
       "name": "MainText_Revision_20261230_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:12",
       "iso": "2026-12-30T00:12:29.000Z",
@@ -81,7 +118,7 @@
     {
       "name": "Introduction_Revision_20261230_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:12",
       "iso": "2026-12-30T00:12:24.000Z",
@@ -90,7 +127,7 @@
     {
       "name": "MainText_Revision_20261230_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:09",
       "iso": "2026-12-30T00:09:04.000Z",
@@ -99,7 +136,7 @@
     {
       "name": "Introduction_Revision_20261230_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:09",
       "iso": "2026-12-30T00:09:00.000Z",
@@ -108,7 +145,7 @@
     {
       "name": "Daily_Research_Report_20261229",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:48.000Z",
@@ -117,7 +154,7 @@
     {
       "name": "Review_Report_20261229_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:43.000Z",
@@ -126,7 +163,7 @@
     {
       "name": "Literature_Review_20261229_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:38.000Z",
@@ -135,7 +172,7 @@
     {
       "name": "Literature_Registry_20261229_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:34.000Z",
@@ -144,7 +181,7 @@
     {
       "name": "MainText_Revision_20261229_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:29.000Z",
@@ -153,7 +190,7 @@
     {
       "name": "Introduction_Revision_20261229_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
       "iso": "2026-12-29T00:16:24.000Z",
@@ -162,7 +199,7 @@
     {
       "name": "MainText_Revision_20261229_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:12",
       "iso": "2026-12-29T00:12:18.000Z",
@@ -171,7 +208,7 @@
     {
       "name": "Introduction_Revision_20261229_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:12",
       "iso": "2026-12-29T00:12:14.000Z",
@@ -180,7 +217,7 @@
     {
       "name": "MainText_Revision_20261229_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:08",
       "iso": "2026-12-29T00:08:31.000Z",
@@ -189,7 +226,7 @@
     {
       "name": "Introduction_Revision_20261229_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:08",
       "iso": "2026-12-29T00:08:26.000Z",
@@ -198,7 +235,7 @@
     {
       "name": "Daily_Research_Report_20261228",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:31.000Z",
@@ -207,7 +244,7 @@
     {
       "name": "Review_Report_20261228_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:26.000Z",
@@ -216,7 +253,7 @@
     {
       "name": "Literature_Review_20261228_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:22.000Z",
@@ -225,7 +262,7 @@
     {
       "name": "Literature_Registry_20261228_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:18.000Z",
@@ -234,7 +271,7 @@
     {
       "name": "MainText_Revision_20261228_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:14.000Z",
@@ -243,7 +280,7 @@
     {
       "name": "Introduction_Revision_20261228_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
       "iso": "2026-12-28T00:18:09.000Z",
@@ -252,7 +289,7 @@
     {
       "name": "MainText_Revision_20261228_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:13",
       "iso": "2026-12-28T00:13:46.000Z",
@@ -261,7 +298,7 @@
     {
       "name": "Introduction_Revision_20261228_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:13",
       "iso": "2026-12-28T00:13:41.000Z",
@@ -270,7 +307,7 @@
     {
       "name": "MainText_Revision_20261228_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:09",
       "iso": "2026-12-28T00:09:11.000Z",
@@ -279,7 +316,7 @@
     {
       "name": "Introduction_Revision_20261228_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:09",
       "iso": "2026-12-28T00:09:07.000Z",
@@ -288,7 +325,7 @@
     {
       "name": "Daily_Research_Report_20261227",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:53.000Z",
@@ -297,7 +334,7 @@
     {
       "name": "Review_Report_20261227_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:49.000Z",
@@ -306,7 +343,7 @@
     {
       "name": "Literature_Review_20261227_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:45.000Z",
@@ -315,7 +352,7 @@
     {
       "name": "Literature_Registry_20261227_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:41.000Z",
@@ -324,7 +361,7 @@
     {
       "name": "MainText_Revision_20261227_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:36.000Z",
@@ -333,7 +370,7 @@
     {
       "name": "Introduction_Revision_20261227_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
       "iso": "2026-12-27T00:13:32.000Z",
@@ -342,7 +379,7 @@
     {
       "name": "MainText_Revision_20261227_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:10",
       "iso": "2026-12-27T00:10:31.000Z",
@@ -351,7 +388,7 @@
     {
       "name": "Introduction_Revision_20261227_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:10",
       "iso": "2026-12-27T00:10:26.000Z",
@@ -360,7 +397,7 @@
     {
       "name": "MainText_Revision_20261227_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:07",
       "iso": "2026-12-27T00:07:58.000Z",
@@ -369,7 +406,7 @@
     {
       "name": "Introduction_Revision_20261227_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:07",
       "iso": "2026-12-27T00:07:53.000Z",
@@ -378,7 +415,7 @@
     {
       "name": "Literature_Registry_20261226_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:27.000Z",
@@ -387,7 +424,7 @@
     {
       "name": "Daily_Research_Report_20261226",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:17.000Z",
@@ -396,7 +433,7 @@
     {
       "name": "Review_Report_20261226_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:12.000Z",
@@ -405,7 +442,7 @@
     {
       "name": "Literature_Review_20261226_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:09.000Z",
@@ -414,7 +451,7 @@
     {
       "name": "MainText_Revision_20261226_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:05.000Z",
@@ -423,7 +460,7 @@
     {
       "name": "Introduction_Revision_20261226_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
       "iso": "2026-12-26T00:19:00.000Z",
@@ -432,7 +469,7 @@
     {
       "name": "MainText_Revision_20261226_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:15",
       "iso": "2026-12-26T00:15:24.000Z",
@@ -441,7 +478,7 @@
     {
       "name": "Introduction_Revision_20261226_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:15",
       "iso": "2026-12-26T00:15:20.000Z",
@@ -450,7 +487,7 @@
     {
       "name": "MainText_Revision_20261226_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:10",
       "iso": "2026-12-26T00:10:05.000Z",
@@ -459,7 +496,7 @@
     {
       "name": "Introduction_Revision_20261226_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:10",
       "iso": "2026-12-26T00:10:00.000Z",
@@ -468,7 +505,7 @@
     {
       "name": "Daily_Research_Report_20261225",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:46.000Z",
@@ -477,7 +514,7 @@
     {
       "name": "Review_Report_20261225_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:41.000Z",
@@ -486,7 +523,7 @@
     {
       "name": "Literature_Review_20261225_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:37.000Z",
@@ -495,7 +532,7 @@
     {
       "name": "Literature_Registry_20261225_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:33.000Z",
@@ -504,7 +541,7 @@
     {
       "name": "MainText_Revision_20261225_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:28.000Z",
@@ -513,7 +550,7 @@
     {
       "name": "Introduction_Revision_20261225_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
       "iso": "2026-12-25T00:14:24.000Z",
@@ -522,7 +559,7 @@
     {
       "name": "MainText_Revision_20261225_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:11",
       "iso": "2026-12-25T00:11:22.000Z",
@@ -531,7 +568,7 @@
     {
       "name": "Introduction_Revision_20261225_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:11",
       "iso": "2026-12-25T00:11:17.000Z",
@@ -540,7 +577,7 @@
     {
       "name": "MainText_Revision_20261225_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:07",
       "iso": "2026-12-25T00:07:38.000Z",
@@ -549,7 +586,7 @@
     {
       "name": "Introduction_Revision_20261225_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:07",
       "iso": "2026-12-25T00:07:34.000Z",
@@ -558,7 +595,7 @@
     {
       "name": "Daily_Research_Report_20261224",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:19",
       "iso": "2026-12-24T00:19:25.000Z",
@@ -567,7 +604,7 @@
     {
       "name": "Review_Report_20261224_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:19",
       "iso": "2026-12-24T00:19:21.000Z",
@@ -576,7 +613,7 @@
     {
       "name": "Literature_Review_20261224_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:17",
       "iso": "2026-12-24T00:17:28.000Z",
@@ -585,7 +622,7 @@
     {
       "name": "Literature_Registry_20261224_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:17",
       "iso": "2026-12-24T00:17:24.000Z",
@@ -594,7 +631,7 @@
     {
       "name": "MainText_Revision_20261224_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:14",
       "iso": "2026-12-24T00:14:36.000Z",
@@ -603,7 +640,7 @@
     {
       "name": "Introduction_Revision_20261224_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:14",
       "iso": "2026-12-24T00:14:32.000Z",
@@ -612,7 +649,7 @@
     {
       "name": "MainText_Revision_20261224_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:08",
       "iso": "2026-12-24T00:08:44.000Z",
@@ -621,7 +658,7 @@
     {
       "name": "Introduction_Revision_20261224_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:08",
       "iso": "2026-12-24T00:08:40.000Z",
@@ -630,7 +667,7 @@
     {
       "name": "Daily_Research_Report_20261223",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
       "iso": "2026-12-23T00:27:26.000Z",
@@ -639,7 +676,7 @@
     {
       "name": "Literature_Review_20261223_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
       "iso": "2026-12-23T00:27:11.000Z",
@@ -648,7 +685,7 @@
     {
       "name": "Literature_Registry_20261223_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
       "iso": "2026-12-23T00:27:06.000Z",
@@ -657,7 +694,7 @@
     {
       "name": "Review_Report_20261223_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
       "iso": "2026-12-23T00:27:01.000Z",
@@ -666,7 +703,7 @@
     {
       "name": "MainText_Revision_20261223_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
       "iso": "2026-12-23T00:26:58.000Z",
@@ -675,7 +712,7 @@
     {
       "name": "Introduction_Revision_20261223_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
       "iso": "2026-12-23T00:26:53.000Z",
@@ -684,7 +721,7 @@
     {
       "name": "Introduction_Revision_20261223_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
       "iso": "2026-12-23T00:26:49.000Z",
@@ -693,7 +730,7 @@
     {
       "name": "MainText_Revision_20261223_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
       "iso": "2026-12-23T00:22:17.000Z",
@@ -702,7 +739,7 @@
     {
       "name": "MainText_Revision_20261223_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
       "iso": "2026-12-23T00:22:13.000Z",
@@ -711,7 +748,7 @@
     {
       "name": "Introduction_Revision_20261223_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
       "iso": "2026-12-23T00:22:06.000Z",
@@ -720,7 +757,7 @@
     {
       "name": "08_Integration_Test_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:14",
       "iso": "2026-12-22T05:14:12.000Z",
@@ -729,7 +766,7 @@
     {
       "name": "07_Integrated_Paper_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:12.000Z",
@@ -738,7 +775,7 @@
     {
       "name": "06_Review_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:09.000Z",
@@ -747,7 +784,7 @@
     {
       "name": "05_References.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:07.000Z",
@@ -756,7 +793,7 @@
     {
       "name": "04_Main_Text_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:05.000Z",
@@ -765,7 +802,7 @@
     {
       "name": "03_Introduction_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:02.000Z",
@@ -774,7 +811,7 @@
     {
       "name": "02_Literature_Review.xlsx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:11",
       "iso": "2026-12-22T05:11:59.000Z",
@@ -783,7 +820,7 @@
     {
       "name": "01_Research_Plan.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "파일",
       "date": "2026-12-22",
       "time_kst": "14:11",
       "iso": "2026-12-22T05:11:45.000Z",
@@ -792,7 +829,7 @@
     {
       "name": "Integrated_Report_20261222_v1",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:53",
       "iso": "2026-12-22T04:53:32.000Z",
@@ -801,7 +838,7 @@
     {
       "name": "Review_Report_20261222_v1",
       "folder": "07_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
       "iso": "2026-12-22T04:52:38.000Z",
@@ -810,7 +847,7 @@
     {
       "name": "Literature_Review_20261222_v1",
       "folder": "03_Literature_Review",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
       "iso": "2026-12-22T04:52:34.000Z",
@@ -819,7 +856,7 @@
     {
       "name": "Literature_Registry_20261222_v1",
       "folder": "06_References",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
       "iso": "2026-12-22T04:52:30.000Z",
@@ -828,7 +865,7 @@
     {
       "name": "MainText_Draft_20261222_v3",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
       "iso": "2026-12-22T04:52:26.000Z",
@@ -837,7 +874,7 @@
     {
       "name": "Introduction_Draft_20261222_v3",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
       "iso": "2026-12-22T04:52:21.000Z",
@@ -846,7 +883,7 @@
     {
       "name": "MainText_Draft_20261222_v2",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:49",
       "iso": "2026-12-22T04:49:27.000Z",
@@ -855,7 +892,7 @@
     {
       "name": "Introduction_Draft_20261222_v2",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:49",
       "iso": "2026-12-22T04:49:22.000Z",
@@ -864,7 +901,7 @@
     {
       "name": "MainText_Draft_20261222_v1",
       "folder": "05_Main_Text",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:46",
       "iso": "2026-12-22T04:46:24.000Z",
@@ -873,7 +910,7 @@
     {
       "name": "Introduction_Draft_20261222_v1",
       "folder": "04_Introduction",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:46",
       "iso": "2026-12-22T04:46:19.000Z",
@@ -882,7 +919,7 @@
     {
       "name": "Daily_Research_Report_20261222",
       "folder": "02_Daily_Reports",
-      "type": "Google Docs",
+      "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:37",
       "iso": "2026-12-22T04:37:36.000Z",
@@ -891,7 +928,7 @@
     {
       "name": "00_sample_research_plan.txt",
       "folder": "00_Research_Plan",
-      "type": "plain",
+      "type": "텍스트",
       "date": "2026-12-22",
       "time_kst": "13:19",
       "iso": "2026-12-22T04:19:15.000Z",
@@ -899,8 +936,8 @@
     },
     {
       "name": "AI_access_test_20261222.txt",
-      "folder": "Root",
-      "type": "plain",
+      "folder": "루트 (AI_Research_Lab)",
+      "type": "텍스트",
       "date": "2026-12-22",
       "time_kst": "13:18",
       "iso": "2026-12-22T04:18:27.000Z",
