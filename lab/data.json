@@ -1,6 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:14 KST",
-  "root_folder_link": "https://drive.google.com/drive/folders/1dSGrzhqQdHcZlWvf_a1pp3LXg28SqyoK",
+  "updated_at": "2027-01-01 09:14 KST",
   "folders": [
     "00_Research_Plan",
     "02_Daily_Reports",
@@ -10,19 +9,106 @@
     "06_References",
     "07_Review",
     "STEP7_Integration_Test",
-    "루트",
-    "01_Papers",
-    "08_Final_Paper",
-    "루트 (AI_Research_Lab)"
+    "루트"
   ],
   "items": [
+    {
+      "name": "MainText_Revision_20270101_v2",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:13",
+      "iso": "2027-01-01T00:13:29Z",
+      "link": "https://docs.google.com/document/d/1xoMYADCeNoBmW1bcQ-wsZfaJyLCHqsXBqLM-i_H1LhA/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20270101_v2",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:13",
+      "iso": "2027-01-01T00:13:25Z",
+      "link": "https://docs.google.com/document/d/1h4tNdxHO57ngdYABvvwG9qno8mz2OrOfwQO7rv5Eics/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20270101_v1",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:09",
+      "iso": "2027-01-01T00:09:38Z",
+      "link": "https://docs.google.com/document/d/19urPNdHZvUAgNIO6-FPfadwBL0E4jIUjmfsSQLTt6uI/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20270101_v1",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:09",
+      "iso": "2027-01-01T00:09:33Z",
+      "link": "https://docs.google.com/document/d/18ZhT4plCsxX1GJ5pCh9BdwbHoWIWefzDt5Hx4PNqlKM/edit?usp=drivesdk"
+    },
+    {
+      "name": "Daily_Research_Report_20261231",
+      "folder": "02_Daily_Reports",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:18",
+      "iso": "2026-12-31T00:18:07Z",
+      "link": "https://docs.google.com/document/d/1tevRXCSWw4Ncyc_tEXZeyXpXnrPzvfdLCd8apoiYuwI/edit?usp=drivesdk"
+    },
+    {
+      "name": "Review_Report_20261231_v1",
+      "folder": "07_Review",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:18",
+      "iso": "2026-12-31T00:18:02Z",
+      "link": "https://docs.google.com/document/d/1N0HvDrS-3Wj0R0wkCesqdlyDick8gZKrHDHxA6AswSc/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Review_20261231_v1",
+      "folder": "03_Literature_Review",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:17",
+      "iso": "2026-12-31T00:17:58Z",
+      "link": "https://docs.google.com/document/d/1cd_BXoTJ7uQcJLyARhno8mZEWQEzv8ZFvjnruN5-N5o/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Registry_20261231_v1",
+      "folder": "06_References",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:17",
+      "iso": "2026-12-31T00:17:54Z",
+      "link": "https://docs.google.com/document/d/1iNtatUnPCc5E8cfCJE2MYSOT2vLNwqZP3ws-M5S5eQo/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20261231_v3",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:17",
+      "iso": "2026-12-31T00:17:50Z",
+      "link": "https://docs.google.com/document/d/1EpQLXr0um631yoP3O3A52vF4Yhol1m4aoa7L4YHRXJI/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20261231_v3",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2026-12-31",
+      "time_kst": "09:17",
+      "iso": "2026-12-31T00:17:45Z",
+      "link": "https://docs.google.com/document/d/1EaLitXha04zqmiEJFtYLO2uS9WhlzQ9UTd02y_8v4Ns/edit?usp=drivesdk"
+    },
     {
       "name": "MainText_Revision_20261231_v2",
       "folder": "05_Main_Text",
       "type": "Google 문서",
       "date": "2026-12-31",
       "time_kst": "09:13",
-      "iso": "2026-12-31T00:13:45.000Z",
+      "iso": "2026-12-31T00:13:45Z",
       "link": "https://docs.google.com/document/d/1kBuuneYLkSN_jkAL_SqF1LGCa5h_1g-EQftg_Hu4eIM/edit?usp=drivesdk"
     },
     {
@@ -31,7 +117,7 @@
       "type": "Google 문서",
       "date": "2026-12-31",
       "time_kst": "09:13",
-      "iso": "2026-12-31T00:13:41.000Z",
+      "iso": "2026-12-31T00:13:41Z",
       "link": "https://docs.google.com/document/d/1jRJoMEUsN5f-o-RZ-cGu3Szm9CiJ1N8rNoSV1ddp43A/edit?usp=drivesdk"
     },
     {
@@ -40,7 +126,7 @@
       "type": "Google 문서",
       "date": "2026-12-31",
       "time_kst": "09:09",
-      "iso": "2026-12-31T00:09:22.000Z",
+      "iso": "2026-12-31T00:09:22Z",
       "link": "https://docs.google.com/document/d/1msSqeBGWIyNHlVYlNWjifDaP9ENSj2IV0Wzdx9YUfas/edit?usp=drivesdk"
     },
     {
@@ -49,7 +135,7 @@
       "type": "Google 문서",
       "date": "2026-12-31",
       "time_kst": "09:09",
-      "iso": "2026-12-31T00:09:17.000Z",
+      "iso": "2026-12-31T00:09:17Z",
       "link": "https://docs.google.com/document/d/1uwI3Kyg_75pPw5zQumu_BBLQqfKlEBgFFBqAnIWLwao/edit?usp=drivesdk"
     },
     {
@@ -58,7 +144,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:53.000Z",
+      "iso": "2026-12-30T00:16:53Z",
       "link": "https://docs.google.com/document/d/1Bl8cqFkVuXWLmlmgUMGex4ggeuSfDfgin-8218Awwhc/edit?usp=drivesdk"
     },
     {
@@ -67,7 +153,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:40.000Z",
+      "iso": "2026-12-30T00:16:40Z",
       "link": "https://docs.google.com/document/d/1uE7ZO4kDjgf81qJxk28VyosWdyLMY5Lk8n_gHIxqhIk/edit?usp=drivesdk"
     },
     {
@@ -76,7 +162,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:36.000Z",
+      "iso": "2026-12-30T00:16:36Z",
       "link": "https://docs.google.com/document/d/1hMECEfAjebDVU47OkJ8f7ROR_nRdDHqcnME1937gHlU/edit?usp=drivesdk"
     },
     {
@@ -85,7 +171,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:32.000Z",
+      "iso": "2026-12-30T00:16:32Z",
       "link": "https://docs.google.com/document/d/1GIUhNNBCHjFxaFVoXI7P_Ey5YTwgDtidhk1iOdGZ04Q/edit?usp=drivesdk"
     },
     {
@@ -94,7 +180,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:27.000Z",
+      "iso": "2026-12-30T00:16:27Z",
       "link": "https://docs.google.com/document/d/1iwUL89mYIRhJve8MN6Q2bBXI81ZmaeWrbyF2t4hhk1U/edit?usp=drivesdk"
     },
     {
@@ -103,7 +189,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:16",
-      "iso": "2026-12-30T00:16:23.000Z",
+      "iso": "2026-12-30T00:16:23Z",
       "link": "https://docs.google.com/document/d/1x8oaOkyZfTWfyhKUiIpXyc6ZmnOfCllWpBhFG4wqQxg/edit?usp=drivesdk"
     },
     {
@@ -112,7 +198,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:12",
-      "iso": "2026-12-30T00:12:29.000Z",
+      "iso": "2026-12-30T00:12:29Z",
       "link": "https://docs.google.com/document/d/1dnCny7OyHgmlTWG_H14yX9W5j2-cazRfu2PMAoJPukA/edit?usp=drivesdk"
     },
     {
@@ -121,7 +207,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:12",
-      "iso": "2026-12-30T00:12:24.000Z",
+      "iso": "2026-12-30T00:12:24Z",
       "link": "https://docs.google.com/document/d/1QFXNVm33w7fgA-aWb2IuhcB76Si2mx8qLNZM0dglwMU/edit?usp=drivesdk"
     },
     {
@@ -130,7 +216,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:09",
-      "iso": "2026-12-30T00:09:04.000Z",
+      "iso": "2026-12-30T00:09:04Z",
       "link": "https://docs.google.com/document/d/1ONWCor1LUvrpyY9GTptJL2S0yhOi4tFPPt8qE4muNLQ/edit?usp=drivesdk"
     },
     {
@@ -139,7 +225,7 @@
       "type": "Google 문서",
       "date": "2026-12-30",
       "time_kst": "09:09",
-      "iso": "2026-12-30T00:09:00.000Z",
+      "iso": "2026-12-30T00:09:00Z",
       "link": "https://docs.google.com/document/d/1lGfheNcMq3SCebk8aNh05A3yr3ks2F30F6kyrh8cEqo/edit?usp=drivesdk"
     },
     {
@@ -148,7 +234,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:48.000Z",
+      "iso": "2026-12-29T00:16:48Z",
       "link": "https://docs.google.com/document/d/1eSwqRRiB0EEvreO7YT6cNCyp9vHQDrMSOPb7as6-HUw/edit?usp=drivesdk"
     },
     {
@@ -157,7 +243,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:43.000Z",
+      "iso": "2026-12-29T00:16:43Z",
       "link": "https://docs.google.com/document/d/1IYgvJjypN8izkY5UUsVgrV7YFdwLlH6R21Rm4_vcVsk/edit?usp=drivesdk"
     },
     {
@@ -166,7 +252,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:38.000Z",
+      "iso": "2026-12-29T00:16:38Z",
       "link": "https://docs.google.com/document/d/1t-U_WNKREHG96xjWviYnPNoQXyZt9Qc6yQzbjvS9330/edit?usp=drivesdk"
     },
     {
@@ -175,7 +261,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:34.000Z",
+      "iso": "2026-12-29T00:16:34Z",
       "link": "https://docs.google.com/document/d/1WX-lC5082mxqxPYoHWPL15yNlL3vMnM9plicju1AXcs/edit?usp=drivesdk"
     },
     {
@@ -184,7 +270,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:29.000Z",
+      "iso": "2026-12-29T00:16:29Z",
       "link": "https://docs.google.com/document/d/1NgFK-4EW5gUR5hwLxtkYbca4MqkFle9LoxKEBYUCod8/edit?usp=drivesdk"
     },
     {
@@ -193,7 +279,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:16",
-      "iso": "2026-12-29T00:16:24.000Z",
+      "iso": "2026-12-29T00:16:24Z",
       "link": "https://docs.google.com/document/d/1ugjkMK5N3nOrqX27py0zVRKUFyuK-umzdkxo-SzTEeU/edit?usp=drivesdk"
     },
     {
@@ -202,7 +288,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:12",
-      "iso": "2026-12-29T00:12:18.000Z",
+      "iso": "2026-12-29T00:12:18Z",
       "link": "https://docs.google.com/document/d/1L6KObwcCvvH00n8Hh5-HUZuVVOSODJac1NBYn3yZEcs/edit?usp=drivesdk"
     },
     {
@@ -211,7 +297,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:12",
-      "iso": "2026-12-29T00:12:14.000Z",
+      "iso": "2026-12-29T00:12:14Z",
       "link": "https://docs.google.com/document/d/1rfyqVD5J20nhpIQEbd-j-XSXZFXz4qN0bhSzp4W-o3g/edit?usp=drivesdk"
     },
     {
@@ -220,7 +306,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:08",
-      "iso": "2026-12-29T00:08:31.000Z",
+      "iso": "2026-12-29T00:08:31Z",
       "link": "https://docs.google.com/document/d/1rQcoEQcGIgmFtV8ywEpEfbKbeirei-cerlCnYK3khgw/edit?usp=drivesdk"
     },
     {
@@ -229,7 +315,7 @@
       "type": "Google 문서",
       "date": "2026-12-29",
       "time_kst": "09:08",
-      "iso": "2026-12-29T00:08:26.000Z",
+      "iso": "2026-12-29T00:08:26Z",
       "link": "https://docs.google.com/document/d/12xGnna2aG05Yo7YY9K4Lp1EH6uCRyg69Q6I6I0yUUOk/edit?usp=drivesdk"
     },
     {
@@ -238,7 +324,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:31.000Z",
+      "iso": "2026-12-28T00:18:31Z",
       "link": "https://docs.google.com/document/d/1Ss2i3Vf24Lgu1dcafLS1_TqM3jOXpePi54m82KmKM3I/edit?usp=drivesdk"
     },
     {
@@ -247,7 +333,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:26.000Z",
+      "iso": "2026-12-28T00:18:26Z",
       "link": "https://docs.google.com/document/d/1aB8kpfPnM3pMNFKg_r5Zb-j5k4NN6OsGtr7T2UFblsM/edit?usp=drivesdk"
     },
     {
@@ -256,7 +342,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:22.000Z",
+      "iso": "2026-12-28T00:18:22Z",
       "link": "https://docs.google.com/document/d/1rbh8RPd874GUWHd6qQZmA8kZ0EsHHaPRrtgvOIPP0vY/edit?usp=drivesdk"
     },
     {
@@ -265,7 +351,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:18.000Z",
+      "iso": "2026-12-28T00:18:18Z",
       "link": "https://docs.google.com/document/d/1-mz6jmbPFrDwWR4qvOyN79jhvN6gUQqt2C8KP6yZZQ8/edit?usp=drivesdk"
     },
     {
@@ -274,7 +360,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:14.000Z",
+      "iso": "2026-12-28T00:18:14Z",
       "link": "https://docs.google.com/document/d/1ZnViH-6YHD_usO5b7NDrv3djSwhUrfliUXQvcGdNYLg/edit?usp=drivesdk"
     },
     {
@@ -283,7 +369,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:18",
-      "iso": "2026-12-28T00:18:09.000Z",
+      "iso": "2026-12-28T00:18:09Z",
       "link": "https://docs.google.com/document/d/10G_UGnBGPRKTFpj1_0H8K-Qg7EOJaosXjmzB81FtdFA/edit?usp=drivesdk"
     },
     {
@@ -292,7 +378,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:13",
-      "iso": "2026-12-28T00:13:46.000Z",
+      "iso": "2026-12-28T00:13:46Z",
       "link": "https://docs.google.com/document/d/1M9QlXIIaVyOS79o8alfg9WEk6z8RidlsjVFlyr-J0ks/edit?usp=drivesdk"
     },
     {
@@ -301,7 +387,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:13",
-      "iso": "2026-12-28T00:13:41.000Z",
+      "iso": "2026-12-28T00:13:41Z",
       "link": "https://docs.google.com/document/d/1zfDJNEXyoAIqtNZ3ivpB5nWxDn7PuXR5ZhpPvnmKRuA/edit?usp=drivesdk"
     },
     {
@@ -310,7 +396,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:09",
-      "iso": "2026-12-28T00:09:11.000Z",
+      "iso": "2026-12-28T00:09:11Z",
       "link": "https://docs.google.com/document/d/106ygLr2dAa9B0BDkRp8lQwxaCg03nAVu7ue2D5ob1gs/edit?usp=drivesdk"
     },
     {
@@ -319,7 +405,7 @@
       "type": "Google 문서",
       "date": "2026-12-28",
       "time_kst": "09:09",
-      "iso": "2026-12-28T00:09:07.000Z",
+      "iso": "2026-12-28T00:09:07Z",
       "link": "https://docs.google.com/document/d/1vZju3M8j8axT8lSe42RBvEBFRmKn5Lf1j3Q_-NuTgtA/edit?usp=drivesdk"
     },
     {
@@ -328,7 +414,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:53.000Z",
+      "iso": "2026-12-27T00:13:53Z",
       "link": "https://docs.google.com/document/d/1ZoxeeIQL048QfAwLwfr39Z7Q5ZWsROO2wfBHl-Y0N48/edit?usp=drivesdk"
     },
     {
@@ -337,7 +423,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:49.000Z",
+      "iso": "2026-12-27T00:13:49Z",
       "link": "https://docs.google.com/document/d/1g5eNW6L56VNt7RRN_OILlHtptQhFki6ikl3xGl2Pu_8/edit?usp=drivesdk"
     },
     {
@@ -346,7 +432,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:45.000Z",
+      "iso": "2026-12-27T00:13:45Z",
       "link": "https://docs.google.com/document/d/1IJrqW9R9dEkcENE0SwAYhjXBs8sotAJLn3Dvz2t_Pxw/edit?usp=drivesdk"
     },
     {
@@ -355,7 +441,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:41.000Z",
+      "iso": "2026-12-27T00:13:41Z",
       "link": "https://docs.google.com/document/d/12jCt1FjhDffc9Dpb4Q13xNBDEMm2R-8_LSTRQxWLD9Q/edit?usp=drivesdk"
     },
     {
@@ -364,7 +450,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:36.000Z",
+      "iso": "2026-12-27T00:13:36Z",
       "link": "https://docs.google.com/document/d/1rFmtlhhCYrQ6oNV8rJCT-NS96dnhrHfpRQRZ1LbX0Rw/edit?usp=drivesdk"
     },
     {
@@ -373,7 +459,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:13",
-      "iso": "2026-12-27T00:13:32.000Z",
+      "iso": "2026-12-27T00:13:32Z",
       "link": "https://docs.google.com/document/d/1Vcaf4A44axH49u0Bqtonuj1keU1M1BphjMk0N5ANxsY/edit?usp=drivesdk"
     },
     {
@@ -382,7 +468,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:10",
-      "iso": "2026-12-27T00:10:31.000Z",
+      "iso": "2026-12-27T00:10:31Z",
       "link": "https://docs.google.com/document/d/1kSaBy6yjwP1ALaKD3doYsPKKfRGOq87c-2cf2GmUQbw/edit?usp=drivesdk"
     },
     {
@@ -391,7 +477,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:10",
-      "iso": "2026-12-27T00:10:26.000Z",
+      "iso": "2026-12-27T00:10:26Z",
       "link": "https://docs.google.com/document/d/1HIB7injznV7wlYE0IRYHN6hTsEif0h1sPAYVUqUP1bc/edit?usp=drivesdk"
     },
     {
@@ -400,7 +486,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:07",
-      "iso": "2026-12-27T00:07:58.000Z",
+      "iso": "2026-12-27T00:07:58Z",
       "link": "https://docs.google.com/document/d/1b8IzhmbcujTiUBpKiWYVlW7zPbtMSy2MbvjTXbHW2_g/edit?usp=drivesdk"
     },
     {
@@ -409,7 +495,7 @@
       "type": "Google 문서",
       "date": "2026-12-27",
       "time_kst": "09:07",
-      "iso": "2026-12-27T00:07:53.000Z",
+      "iso": "2026-12-27T00:07:53Z",
       "link": "https://docs.google.com/document/d/1cTud2bBkB2whsipS8QvW_kT-mlKyTew_5kRnk9tQ6kQ/edit?usp=drivesdk"
     },
     {
@@ -418,7 +504,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:27.000Z",
+      "iso": "2026-12-26T00:19:27Z",
       "link": "https://docs.google.com/document/d/1UIyMzrnO9DprIsm1vojPAl6At8H7-iUUE9Sj7W_12HY/edit?usp=drivesdk"
     },
     {
@@ -427,7 +513,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:17.000Z",
+      "iso": "2026-12-26T00:19:17Z",
       "link": "https://docs.google.com/document/d/1MQxBr98CXo2Ppx7yl-pd-53BonWx1MCXw3xJqgfULVk/edit?usp=drivesdk"
     },
     {
@@ -436,7 +522,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:12.000Z",
+      "iso": "2026-12-26T00:19:12Z",
       "link": "https://docs.google.com/document/d/11_REHdJ0pcg_smvQJpvhpR0YKod9U-4dNpw8k8EF-KY/edit?usp=drivesdk"
     },
     {
@@ -445,7 +531,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:09.000Z",
+      "iso": "2026-12-26T00:19:09Z",
       "link": "https://docs.google.com/document/d/1h9Ci0LP53cd3v6r6fMT_LETd1JxR0w8efPsbzH2o5bc/edit?usp=drivesdk"
     },
     {
@@ -454,7 +540,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:05.000Z",
+      "iso": "2026-12-26T00:19:05Z",
       "link": "https://docs.google.com/document/d/1p71XlrNdebySeh1nEoriG1GkK-UaL_nJlippX53MuMc/edit?usp=drivesdk"
     },
     {
@@ -463,7 +549,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:19",
-      "iso": "2026-12-26T00:19:00.000Z",
+      "iso": "2026-12-26T00:19:00Z",
       "link": "https://docs.google.com/document/d/19DZNifaYaoeWTf5oFtXD9UieJLaFQxK2xGhji6BeS84/edit?usp=drivesdk"
     },
     {
@@ -472,7 +558,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:15",
-      "iso": "2026-12-26T00:15:24.000Z",
+      "iso": "2026-12-26T00:15:24Z",
       "link": "https://docs.google.com/document/d/1Ex5GF-X40QirJvj7Lqlz1WjvADXM1KeweIIN1fVas0g/edit?usp=drivesdk"
     },
     {
@@ -481,7 +567,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:15",
-      "iso": "2026-12-26T00:15:20.000Z",
+      "iso": "2026-12-26T00:15:20Z",
       "link": "https://docs.google.com/document/d/1n49_ja38jP8lUoa_sgW3LcRo-j7N1XWpA7VoUp3EyT0/edit?usp=drivesdk"
     },
     {
@@ -490,7 +576,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:10",
-      "iso": "2026-12-26T00:10:05.000Z",
+      "iso": "2026-12-26T00:10:05Z",
       "link": "https://docs.google.com/document/d/1T9WIzKwN1clWiCZg_WRW5uef4v6SSOeZ3qZ3UF1aEMQ/edit?usp=drivesdk"
     },
     {
@@ -499,7 +585,7 @@
       "type": "Google 문서",
       "date": "2026-12-26",
       "time_kst": "09:10",
-      "iso": "2026-12-26T00:10:00.000Z",
+      "iso": "2026-12-26T00:10:00Z",
       "link": "https://docs.google.com/document/d/1pEF158hMAmzK9MEiZ4ETUDPPIjlRze6b-UgHi5BbKz4/edit?usp=drivesdk"
     },
     {
@@ -508,7 +594,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:46.000Z",
+      "iso": "2026-12-25T00:14:46Z",
       "link": "https://docs.google.com/document/d/1KaJvzgTOARs-yilXKll8io1uH1KGJaVQdKdz6jas6E4/edit?usp=drivesdk"
     },
     {
@@ -517,7 +603,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:41.000Z",
+      "iso": "2026-12-25T00:14:41Z",
       "link": "https://docs.google.com/document/d/17ObDp4dtF8Unn5F7HUnLQS5RDHZBVMYHpa_fyVqAmK8/edit?usp=drivesdk"
     },
     {
@@ -526,7 +612,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:37.000Z",
+      "iso": "2026-12-25T00:14:37Z",
       "link": "https://docs.google.com/document/d/1Njf90Op3dtL4iRbZSvI39S3yKBr6FH4V5kCSUCPDsPI/edit?usp=drivesdk"
     },
     {
@@ -535,7 +621,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:33.000Z",
+      "iso": "2026-12-25T00:14:33Z",
       "link": "https://docs.google.com/document/d/1jSEEfL613iUDPUF5qnAL9cmq_vRQqrdTPktDf3XsFsM/edit?usp=drivesdk"
     },
     {
@@ -544,7 +630,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:28.000Z",
+      "iso": "2026-12-25T00:14:28Z",
       "link": "https://docs.google.com/document/d/1p6hOahTDNB-JybwXWLIdWX0GmpQzYSAeR6NPkSSwoNQ/edit?usp=drivesdk"
     },
     {
@@ -553,7 +639,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:14",
-      "iso": "2026-12-25T00:14:24.000Z",
+      "iso": "2026-12-25T00:14:24Z",
       "link": "https://docs.google.com/document/d/1iB3lPTE3Ey0OasED4LTVU5VlvDhcaDdxntnmk_ESXOs/edit?usp=drivesdk"
     },
     {
@@ -562,7 +648,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:11",
-      "iso": "2026-12-25T00:11:22.000Z",
+      "iso": "2026-12-25T00:11:22Z",
       "link": "https://docs.google.com/document/d/1oTamCDz5G3xEUBzVP-kUxBf0XJIbp7ORnPN_4VVqGqA/edit?usp=drivesdk"
     },
     {
@@ -571,7 +657,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:11",
-      "iso": "2026-12-25T00:11:17.000Z",
+      "iso": "2026-12-25T00:11:17Z",
       "link": "https://docs.google.com/document/d/192wJCbsQdUDRuQLgamWMPKbIm2DyL5uURCx5SSpSLhU/edit?usp=drivesdk"
     },
     {
@@ -580,7 +666,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:07",
-      "iso": "2026-12-25T00:07:38.000Z",
+      "iso": "2026-12-25T00:07:38Z",
       "link": "https://docs.google.com/document/d/19jKDFnojnYCx4jKmoyK7CyLjC1QcwEI6Vym4O3wHonM/edit?usp=drivesdk"
     },
     {
@@ -589,7 +675,7 @@
       "type": "Google 문서",
       "date": "2026-12-25",
       "time_kst": "09:07",
-      "iso": "2026-12-25T00:07:34.000Z",
+      "iso": "2026-12-25T00:07:34Z",
       "link": "https://docs.google.com/document/d/14o5Lx106Jbhvu1sKxSAAMaPXYONvdxJbe7r7i-L8Ns0/edit?usp=drivesdk"
     },
     {
@@ -598,7 +684,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:19",
-      "iso": "2026-12-24T00:19:25.000Z",
+      "iso": "2026-12-24T00:19:25Z",
       "link": "https://docs.google.com/document/d/1VOXLgMFnofdKyXq0xs9jcPaT2tjKf8HVVE-SEgy2clA/edit?usp=drivesdk"
     },
     {
@@ -607,7 +693,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:19",
-      "iso": "2026-12-24T00:19:21.000Z",
+      "iso": "2026-12-24T00:19:21Z",
       "link": "https://docs.google.com/document/d/10Vr-UIxfaxtJ-6dHdfojUYxUiplL9QW1g3C1p6MgvUY/edit?usp=drivesdk"
     },
     {
@@ -616,7 +702,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:17",
-      "iso": "2026-12-24T00:17:28.000Z",
+      "iso": "2026-12-24T00:17:28Z",
       "link": "https://docs.google.com/document/d/1aIgBZ2AgCzGdkyc0wiQ7wWLxWmP8qUjLdp2OMxy6bJk/edit?usp=drivesdk"
     },
     {
@@ -625,7 +711,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:17",
-      "iso": "2026-12-24T00:17:24.000Z",
+      "iso": "2026-12-24T00:17:24Z",
       "link": "https://docs.google.com/document/d/1ArrrGfL9uZg7DzhpjCu_EIhnDbmLOzzqBjmIiklJD_k/edit?usp=drivesdk"
     },
     {
@@ -634,7 +720,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:14",
-      "iso": "2026-12-24T00:14:36.000Z",
+      "iso": "2026-12-24T00:14:36Z",
       "link": "https://docs.google.com/document/d/1eypB91TiF0pEc5rdh0QZiNyUsXrim3EgyqTgIK5IGuA/edit?usp=drivesdk"
     },
     {
@@ -643,7 +729,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:14",
-      "iso": "2026-12-24T00:14:32.000Z",
+      "iso": "2026-12-24T00:14:32Z",
       "link": "https://docs.google.com/document/d/1E6y8KHPLsI2n8dZzB4pIEOoGNnkbJUrSt9StTPNucj4/edit?usp=drivesdk"
     },
     {
@@ -652,7 +738,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:08",
-      "iso": "2026-12-24T00:08:44.000Z",
+      "iso": "2026-12-24T00:08:44Z",
       "link": "https://docs.google.com/document/d/1Y0PScfjVyNv9M2JE9jyvwCTnf8ahSkZgo2IRqVwvwg0/edit?usp=drivesdk"
     },
     {
@@ -661,7 +747,7 @@
       "type": "Google 문서",
       "date": "2026-12-24",
       "time_kst": "09:08",
-      "iso": "2026-12-24T00:08:40.000Z",
+      "iso": "2026-12-24T00:08:40Z",
       "link": "https://docs.google.com/document/d/1t8LWCm55ajez-iO1wEVTqD1JMjdZ5rhSJ0veVnAhUis/edit?usp=drivesdk"
     },
     {
@@ -670,7 +756,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
-      "iso": "2026-12-23T00:27:26.000Z",
+      "iso": "2026-12-23T00:27:26Z",
       "link": "https://docs.google.com/document/d/1l83JTVRN1oN37CqAOdxu-oMqPF_0Ynmkv3CpG2GgmAk/edit?usp=drivesdk"
     },
     {
@@ -679,7 +765,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
-      "iso": "2026-12-23T00:27:11.000Z",
+      "iso": "2026-12-23T00:27:11Z",
       "link": "https://docs.google.com/document/d/1LCqf-JwNfyVxSxxR-4k8xxwQcKiOrZFwgrL269vax2M/edit?usp=drivesdk"
     },
     {
@@ -688,7 +774,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
-      "iso": "2026-12-23T00:27:06.000Z",
+      "iso": "2026-12-23T00:27:06Z",
       "link": "https://docs.google.com/document/d/1ekHHUnjNIU8s68ukoug41am2aUf6F3u3gxoIjb1oVZQ/edit?usp=drivesdk"
     },
     {
@@ -697,7 +783,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:27",
-      "iso": "2026-12-23T00:27:01.000Z",
+      "iso": "2026-12-23T00:27:01Z",
       "link": "https://docs.google.com/document/d/1sc1woMfEUfaSDViw_jPo2eGSMaQcZA_4TS9Z8TWW788/edit?usp=drivesdk"
     },
     {
@@ -706,7 +792,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
-      "iso": "2026-12-23T00:26:58.000Z",
+      "iso": "2026-12-23T00:26:58Z",
       "link": "https://docs.google.com/document/d/1DM7HCCm748tWz0MjFU-xGqhbszL4qrBj-Onhxfmexak/edit?usp=drivesdk"
     },
     {
@@ -715,7 +801,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
-      "iso": "2026-12-23T00:26:53.000Z",
+      "iso": "2026-12-23T00:26:53Z",
       "link": "https://docs.google.com/document/d/1iNMNS8dhORH-Zy6sBt0c1Brp6RI1l6xk0Y5rgSZUGrM/edit?usp=drivesdk"
     },
     {
@@ -724,7 +810,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:26",
-      "iso": "2026-12-23T00:26:49.000Z",
+      "iso": "2026-12-23T00:26:49Z",
       "link": "https://docs.google.com/document/d/1d5FEbn51lAKelThqCZOiZWOTVPASz3RcJ2BA4DXaoCg/edit?usp=drivesdk"
     },
     {
@@ -733,7 +819,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
-      "iso": "2026-12-23T00:22:17.000Z",
+      "iso": "2026-12-23T00:22:17Z",
       "link": "https://docs.google.com/document/d/1ubyCFVzRYsH8qD68KV-7yJzZjTBTP9yCDbg5HDTNUws/edit?usp=drivesdk"
     },
     {
@@ -742,7 +828,7 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
-      "iso": "2026-12-23T00:22:13.000Z",
+      "iso": "2026-12-23T00:22:13Z",
       "link": "https://docs.google.com/document/d/1QHAowryRtJGpoK0cUl1XAS38QWxVg8Qs0yVn8vrd69o/edit?usp=drivesdk"
     },
     {
@@ -751,79 +837,79 @@
       "type": "Google 문서",
       "date": "2026-12-23",
       "time_kst": "09:22",
-      "iso": "2026-12-23T00:22:06.000Z",
+      "iso": "2026-12-23T00:22:06Z",
       "link": "https://docs.google.com/document/d/12qe2CmOC-FE6J_LmRN-Zbccn7pXw-sJjsq8zzQuGX_o/edit?usp=drivesdk"
     },
     {
       "name": "08_Integration_Test_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:14",
-      "iso": "2026-12-22T05:14:12.000Z",
+      "iso": "2026-12-22T05:14:12Z",
       "link": "https://docs.google.com/document/d/1W1aX9TalPy6KC2f70_L3vOi9V_5mcKQ2/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "07_Integrated_Paper_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:12",
-      "iso": "2026-12-22T05:12:12.000Z",
+      "iso": "2026-12-22T05:12:12Z",
       "link": "https://docs.google.com/document/d/14yHXfht4v-rGg9JCQ05nhQzBfOWu0Bqv/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "06_Review_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:12",
-      "iso": "2026-12-22T05:12:09.000Z",
+      "iso": "2026-12-22T05:12:09Z",
       "link": "https://docs.google.com/document/d/1LDfLlCzyqVz7Lzl5IbqJVZV1k7_I_iFO/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "05_References.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:12",
-      "iso": "2026-12-22T05:12:07.000Z",
+      "iso": "2026-12-22T05:12:07Z",
       "link": "https://docs.google.com/document/d/1UwlHnH5eXaR3_XcNqMMdNXjh_7PB7v0L/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "04_Main_Text_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:12",
-      "iso": "2026-12-22T05:12:05.000Z",
+      "iso": "2026-12-22T05:12:05Z",
       "link": "https://docs.google.com/document/d/1pwkUVJ4gUZVSee927GJoPYXzZu0EfiaR/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "03_Introduction_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:12",
-      "iso": "2026-12-22T05:12:02.000Z",
+      "iso": "2026-12-22T05:12:02Z",
       "link": "https://docs.google.com/document/d/1MIX0MdIo1yLbG0oScX449cB2ho01oWzG/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "02_Literature_Review.xlsx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "date": "2026-12-22",
       "time_kst": "14:11",
-      "iso": "2026-12-22T05:11:59.000Z",
+      "iso": "2026-12-22T05:11:59Z",
       "link": "https://docs.google.com/spreadsheets/d/1oNx6x3wAerSDbW_r1-Hdd8PNNew0f37G/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
       "name": "01_Research_Plan.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "파일",
+      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
       "date": "2026-12-22",
       "time_kst": "14:11",
-      "iso": "2026-12-22T05:11:45.000Z",
+      "iso": "2026-12-22T05:11:45Z",
       "link": "https://docs.google.com/document/d/1n6Dj1Ed402yUeOPUFNqUv10V9NhjY_6o/edit?usp=drivesdk&ouid=109063171514290640238&rtpof=true&sd=true"
     },
     {
@@ -832,7 +918,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:53",
-      "iso": "2026-12-22T04:53:32.000Z",
+      "iso": "2026-12-22T04:53:32Z",
       "link": "https://docs.google.com/document/d/1IVfS60-5_4fiYWDsX-0vZdIfgQKMEbQHzGYbB2N1TzQ/edit?usp=drivesdk"
     },
     {
@@ -841,7 +927,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
-      "iso": "2026-12-22T04:52:38.000Z",
+      "iso": "2026-12-22T04:52:38Z",
       "link": "https://docs.google.com/document/d/1QNKymYKtoUjhfNXx-Ca_5FDwTFAkXTqxzCv3BhwfK1I/edit?usp=drivesdk"
     },
     {
@@ -850,7 +936,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
-      "iso": "2026-12-22T04:52:34.000Z",
+      "iso": "2026-12-22T04:52:34Z",
       "link": "https://docs.google.com/document/d/1IJf4g4idS6zdb0uhva4pBeS4UHRBLiINwefvH1hGT18/edit?usp=drivesdk"
     },
     {
@@ -859,7 +945,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
-      "iso": "2026-12-22T04:52:30.000Z",
+      "iso": "2026-12-22T04:52:30Z",
       "link": "https://docs.google.com/document/d/1obRgRmZPpvuNuWmSlx94A4P_1HQLHQR-fNuG8A6QOqI/edit?usp=drivesdk"
     },
     {
@@ -868,7 +954,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
-      "iso": "2026-12-22T04:52:26.000Z",
+      "iso": "2026-12-22T04:52:26Z",
       "link": "https://docs.google.com/document/d/1KWBIjBsDnxTZtpkKJxpZLhiUuNbDuiceklpoRpk5Dnk/edit?usp=drivesdk"
     },
     {
@@ -877,7 +963,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:52",
-      "iso": "2026-12-22T04:52:21.000Z",
+      "iso": "2026-12-22T04:52:21Z",
       "link": "https://docs.google.com/document/d/1oz500yimZkWs4yWhp4KQRueHrN1bxO8QaKZQZLS9g94/edit?usp=drivesdk"
     },
     {
@@ -886,7 +972,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:49",
-      "iso": "2026-12-22T04:49:27.000Z",
+      "iso": "2026-12-22T04:49:27Z",
       "link": "https://docs.google.com/document/d/1akcVGn2mBN2uB5fO3eZCdM7V_96ydrcjI4qMpYcheKk/edit?usp=drivesdk"
     },
     {
@@ -895,7 +981,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:49",
-      "iso": "2026-12-22T04:49:22.000Z",
+      "iso": "2026-12-22T04:49:22Z",
       "link": "https://docs.google.com/document/d/1SErMvgNqfrmlXF-1NVNTFuLw58IseCvc2ZjprpHZEw0/edit?usp=drivesdk"
     },
     {
@@ -904,7 +990,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:46",
-      "iso": "2026-12-22T04:46:24.000Z",
+      "iso": "2026-12-22T04:46:24Z",
       "link": "https://docs.google.com/document/d/18GAEyuWz6SOc2CVpvofwKqSn44E9rWfgeKPCePbgPZ8/edit?usp=drivesdk"
     },
     {
@@ -913,7 +999,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:46",
-      "iso": "2026-12-22T04:46:19.000Z",
+      "iso": "2026-12-22T04:46:19Z",
       "link": "https://docs.google.com/document/d/1Bo4Gv5jgBbtg0fVJ5TF74Ms0_CQ02Gxt5Ed-x7uKUMI/edit?usp=drivesdk"
     },
     {
@@ -922,7 +1008,7 @@
       "type": "Google 문서",
       "date": "2026-12-22",
       "time_kst": "13:37",
-      "iso": "2026-12-22T04:37:36.000Z",
+      "iso": "2026-12-22T04:37:36Z",
       "link": "https://docs.google.com/document/d/16VzEPjkqYNt2qGQIenQWDJUHIeQAY30ISZQSYVa1AdY/edit?usp=drivesdk"
     },
     {
@@ -931,16 +1017,16 @@
       "type": "텍스트",
       "date": "2026-12-22",
       "time_kst": "13:19",
-      "iso": "2026-12-22T04:19:15.000Z",
+      "iso": "2026-12-22T04:19:15Z",
       "link": "https://drive.google.com/file/d/1hqYiUR-opezdIBmxGe32MyAI55hPAic7/view?usp=drivesdk"
     },
     {
       "name": "AI_access_test_20261222.txt",
-      "folder": "루트 (AI_Research_Lab)",
+      "folder": "루트",
       "type": "텍스트",
       "date": "2026-12-22",
       "time_kst": "13:18",
-      "iso": "2026-12-22T04:18:27.000Z",
+      "iso": "2026-12-22T04:18:27Z",
       "link": "https://drive.google.com/file/d/1bjYPLvFURpnjKW75T5OiFM5XDAo7AvPj/view?usp=drivesdk"
     }
   ]
