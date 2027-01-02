@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:14 KST",
+  "updated_at": "2027-01-02 09:20 KST",
   "folders": [
     "00_Research_Plan",
     "02_Daily_Reports",
@@ -12,6 +12,96 @@
     "루트"
   ],
   "items": [
+    {
+      "name": "MainText_Revision_20270102_v2",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2027-01-02",
+      "time_kst": "09:16",
+      "iso": "2027-01-02T00:16:25Z",
+      "link": "https://docs.google.com/document/d/1cTxJ3l0gwP54rIhbMma6nOigLWkObWRRbXA9i9PhDcM/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20270102_v2",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2027-01-02",
+      "time_kst": "09:16",
+      "iso": "2027-01-02T00:16:20Z",
+      "link": "https://docs.google.com/document/d/1jTy6_KGNWfffSnFbzVOI0O97hrJ_F7X4A7K6W50X-_M/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20270102_v1",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2027-01-02",
+      "time_kst": "09:11",
+      "iso": "2027-01-02T00:11:27Z",
+      "link": "https://docs.google.com/document/d/1YzqACBeQuS-RvSZSWvJLU9ZMIltMV7r5ZUwUqtQxNBw/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20270102_v1",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2027-01-02",
+      "time_kst": "09:11",
+      "iso": "2027-01-02T00:11:23Z",
+      "link": "https://docs.google.com/document/d/1Y-Mf5RY9JZDP72fSOnx55Fzn4UK_9yWMvNN8lBTv2jk/edit?usp=drivesdk"
+    },
+    {
+      "name": "Daily_Research_Report_20270101",
+      "folder": "02_Daily_Reports",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:39Z",
+      "link": "https://docs.google.com/document/d/1Ajb2VZyQVT2w2R2QfzEKo7zZdfnbYNJ9kusxBNRo27k/edit?usp=drivesdk"
+    },
+    {
+      "name": "Review_Report_20270101_v1",
+      "folder": "07_Review",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:35Z",
+      "link": "https://docs.google.com/document/d/1jb7hRJJPllvllprCJN91m8LIoFXRdGTrnE0qx85tgUw/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Review_20270101_v1",
+      "folder": "03_Literature_Review",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:30Z",
+      "link": "https://docs.google.com/document/d/11nPNPBYy6cKElOGg5LKRa2HwoBbFDDaBOGmCa1-2fLM/edit?usp=drivesdk"
+    },
+    {
+      "name": "Literature_Registry_20270101_v1",
+      "folder": "06_References",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:26Z",
+      "link": "https://docs.google.com/document/d/18hUsoK59hoqmSnjS_-xIYezpXjL588ZcnVThHAj2Nb0/edit?usp=drivesdk"
+    },
+    {
+      "name": "MainText_Revision_20270101_v3",
+      "folder": "05_Main_Text",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:22Z",
+      "link": "https://docs.google.com/document/d/1MAk1gCfYt68DKN3REgFl0_zKVS5agw9x1S5G-twKvho/edit?usp=drivesdk"
+    },
+    {
+      "name": "Introduction_Revision_20270101_v3",
+      "folder": "04_Introduction",
+      "type": "Google 문서",
+      "date": "2027-01-01",
+      "time_kst": "09:18",
+      "iso": "2027-01-01T00:18:17Z",
+      "link": "https://docs.google.com/document/d/1ykbFWMM9cSEx_YpYgCN54fxxA0gf0YoP2xqEV-zn1JU/edit?usp=drivesdk"
+    },
     {
       "name": "MainText_Revision_20270101_v2",
       "folder": "05_Main_Text",
@@ -843,7 +933,7 @@
     {
       "name": "08_Integration_Test_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:14",
       "iso": "2026-12-22T05:14:12Z",
@@ -852,7 +942,7 @@
     {
       "name": "07_Integrated_Paper_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:12Z",
@@ -861,7 +951,7 @@
     {
       "name": "06_Review_Report.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:09Z",
@@ -870,7 +960,7 @@
     {
       "name": "05_References.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:07Z",
@@ -879,7 +969,7 @@
     {
       "name": "04_Main_Text_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:05Z",
@@ -888,7 +978,7 @@
     {
       "name": "03_Introduction_Draft.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:12",
       "iso": "2026-12-22T05:12:02Z",
@@ -897,7 +987,7 @@
     {
       "name": "02_Literature_Review.xlsx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "type": "XLSX",
       "date": "2026-12-22",
       "time_kst": "14:11",
       "iso": "2026-12-22T05:11:59Z",
@@ -906,7 +996,7 @@
     {
       "name": "01_Research_Plan.docx",
       "folder": "STEP7_Integration_Test",
-      "type": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "type": "DOCX",
       "date": "2026-12-22",
       "time_kst": "14:11",
       "iso": "2026-12-22T05:11:45Z",
@@ -1014,7 +1104,7 @@
     {
       "name": "00_sample_research_plan.txt",
       "folder": "00_Research_Plan",
-      "type": "텍스트",
+      "type": "TXT",
       "date": "2026-12-22",
       "time_kst": "13:19",
       "iso": "2026-12-22T04:19:15Z",
@@ -1023,7 +1113,7 @@
     {
       "name": "AI_access_test_20261222.txt",
       "folder": "루트",
-      "type": "텍스트",
+      "type": "TXT",
       "date": "2026-12-22",
       "time_kst": "13:18",
       "iso": "2026-12-22T04:18:27Z",
